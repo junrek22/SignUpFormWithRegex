@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regex Pattern</title>
+    <style>
+        html, body {
+            padding:0;
+            margin:0;
+            font-family: sans-serif;
+            background: #EAEFEF;
+        }
+        .container {
+            height: 100vh;
+            width: 100vw;
+            display: flex;
+            align-items: center;
+            
+        }
+        .form-container {
+            width: 500px;
+            background-color: #EAECF0;
+            margin:auto;
+            padding:1rem;
+            border-radius: 10px;
+            box-shadow: rgba(0, 0, 0, 0.15) 0px 15px 25px, rgba(0, 0, 0, 0.05) 0px 5px 10px;
+        }
+        .form-field {
+           margin:20px 0px 0px 0px;
+           border-radius: 5px;
+        }
+        ul {
+            list-style: circle;
+            padding:0px 0px 0px 20px;
+            margin:0;
+        }
+        ul li {
+            padding-bottom: 10px;
+            font-size: .7rem;
+        }
+        input{
+            width: 100%;
+            box-sizing: border-box;
+            padding:10px;
+            margin-top: 6px;
+            outline: none;
+        }
+        .valid-control {
+            margin-top:7px;
+        }
+        button{
+            margin-top: .8rem;
+            padding:5px 20px;
+            outline: none;
+            cursor: pointer;
+        }
+        label{
+            font-size: .9em;
+        }
+        a {
+            font-size: .7em;
+            text-decoration: none;
+            color:black;
+        }
+        a:hover{
+            color:#D84040;
+        }
+        .foot-field {
+            margin-top: 3px;
+        }
+        #password2Toast {
+            margin-top: .5rem;
+            font-size: .7em;
+        }
+        #footer-toast {
+            margin-top: 1rem;
+            font-size: .8em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="form-container">
+            <form id="form">
+                <div>
+                    <h2 style="margin: 15px 0px; padding:0;">SIGN UP FORM</h2>
+                </div>
+                <div class="form-field">
+                    <label for="fname"><span style="color:#D84040">*</span> First name</label><br> 
+                    <input type="text" name="" id="fname" placeholder="First name">
+                    
+                </div>
+                <div class="form-field">
+                    <label for="lname"><span style="color:#D84040">*</span> Last name</label><br> 
+                    <input type="text" name="" id="lname" placeholder="Last name">
+     
+                    
+                </div>
+                <div class="form-field">
+                    <label for="email"><span style="color:#D84040">*</span> Email</label><br> 
+                    <input type="text" name="" id="email" placeholder="Email">
+                    <div class="valid-control">
+                        <ul>
+                            <li class="email-val">There should be at least 1 Uppercase.</li>
+                            <li class="email-val">There should be at least five (5) characters length.</li>
+                            <li class="email-val">Combination of Letters, Numbers, and Special Characters.</li>
+                            <li class="email-val">Must use Gmail Only.</li>
+                        </ul>
+                    </div>
+                    
+                </div>
+                <div class="form-field">
+                    <label for="password"><span style="color:#D84040">*</span> Password</label><br>
+                    <input type="password" name="" id="password" placeholder="Password">
+                    <div class="valid-control">
+                        <ul>
+                            <li class="password-val">The password should be at least 8 characters length.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="form-field">
+                    <label for="password_2"><span style="color:#D84040">*</span>Confirm Password</label><br>
+                    <input type="password" name="" id="password_2" placeholder="Password">
+                    <div id="password2Toast"><span id="passwordMatch" style="color: #D84040;"></span></div>
+                </div>
+                <button type="submit">Submit</button>
+                <div id="footer-toast"><span id="submitValid"></span></div>
+            </form>
+        </div>
+    </div>
+</body>
+<script src="script.js"></script>
+</html>
